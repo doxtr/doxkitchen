@@ -1,0 +1,82 @@
+[project]
+name = "doxkitchen"
+version = "0.1.0"
+source_dir = "source"
+build_dir = "build"
+latex_name = "doxkitchen"
+
+[html]
+theme = "doxtr_saffron"
+downloads_subdir = "_static/downloads"
+nojekyll = true
+
+[pdf]
+light = true
+dark = true
+light_filename = "doxkitchen-light.pdf"
+dark_filename = "doxkitchen-dark.pdf"
+copy_to_html_downloads = true
+
+[epub]
+enabled = true
+theme = "doxtr_epub_saffron"
+filename = "doxkitchen.epub"
+auto = true
+light = true
+dark = true
+light_filename = "doxkitchen-light.epub"
+dark_filename = "doxkitchen-dark.epub"
+copy_to_html_downloads = true
+validate_xml = true
+
+[verify]
+required_html_pages = [
+  "index.html",
+  "bread-baking/country-sourdough.html",
+  "bread-baking/cardamom-saffron-buns.html",
+  "breakfast/baked-shakshuka.html",
+  "breakfast/buckwheat-dutch-baby.html",
+  "mains/risotto-alla-milanese.html",
+  "mains/herb-roast-chicken.html",
+  "mains/miso-eggplant-bowl.html",
+  "soups-salads/butternut-squash-veloute.html",
+  "soups-salads/charred-broccolini-burrata.html",
+  "desserts-pantry/chocolate-olive-oil-torte.html",
+  "desserts-pantry/preserved-lemons-salsa-verde.html",
+]
+check_html_fonts = true
+check_epub_xml = true
+check_epub_fonts = true
+check_downloads = true
+min_html_font_urls = 15
+required_fonts = [
+  "CrimsonText-Regular.ttf",
+  "CrimsonText-SemiBold.ttf",
+  "CrimsonText-Bold.ttf",
+  "CrimsonText-Italic.ttf",
+  "CrimsonText-BoldItalic.ttf",
+  "Lato-Regular.ttf",
+  "Lato-Medium.ttf",
+  "Lato-SemiBold.ttf",
+  "Lato-Bold.ttf",
+  "Lato-Italic.ttf",
+  "Lato-BoldItalic.ttf",
+  "IBMPlexMono-Regular.ttf",
+  "IBMPlexMono-Bold.ttf",
+  "IBMPlexMono-Italic.ttf",
+  "IBMPlexMono-BoldItalic.ttf",
+]
+
+[preview]
+page = "index"
+pdf_markers = [
+  "The Saffron Table",
+  "Country Sourdough Boule",
+  "Risotto alla Milanese",
+  "Baked Shakshuka",
+]
+html_viewport_width = 1440
+html_viewport_height = 1800
+epub_viewport_width = 820
+epub_viewport_height = 1180
+device_scale_factor = 2.0
