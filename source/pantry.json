@@ -83,6 +83,25 @@
       },
       "density_g_per_ml": 0.47,
       "portions": { "tbsp": 7.0, "tsp": 2.3 }
+    },
+    {
+      "id": "quince-jelly",
+      "name": "Quince jelly (e.g. Bonne Maman)",
+      "aliases": ["quince jelly", "quince jam", "quittengelee", "quitten gelee"],
+      "category": "Pantry",
+      "per_100g": {
+        "calories": 242,
+        "proteinContent": 0.2,
+        "carbohydrateContent": 60.0,
+        "fatContent": 0.1,
+        "saturatedFatContent": 0.0,
+        "fiberContent": 1.0,
+        "sugarContent": 59.0,
+        "sodiumContent": 10,
+        "cholesterolContent": 0
+      },
+      "density_g_per_ml": 1.3,
+      "portions": { "tbsp": 20.0, "tsp": 6.7, "jar": 370.0 }
     }
   ]
 }

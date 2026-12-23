@@ -3,8 +3,8 @@
 project = "The Saffron Table"
 copyright = "2026, DoxKitchen · Doxtr Saffron Showcase"
 author = "DoxKitchen Test Kitchen"
-version = "0.5.0"
-release = "0.5.0"
+version = "0.5.1"
+release = "0.5.1"
 language = "en"
 
 extensions = [

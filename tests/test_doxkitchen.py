@@ -23,6 +23,7 @@ def test_doxkitchen_sources_complete() -> None:
         "butternut-veloute.jpg",
         "broccolini-burrata.jpg",
         "chocolate-torte.jpg",
+        "hildabroetchen.jpg",
         "pantry-lemons.jpg",
     ]
     for img in expected_imgs:
@@ -30,7 +31,7 @@ def test_doxkitchen_sources_complete() -> None:
         assert p.is_file() and p.stat().st_size > 10_000, f"Missing or tiny image: {p}"
 
     jsonld_files = sorted((ROOT / "source").rglob("*.jsonld"))
-    assert len(jsonld_files) == 12, f"Expected 12 .jsonld source recipes, got {len(jsonld_files)}"
+    assert len(jsonld_files) == 13, f"Expected 13 .jsonld source recipes, got {len(jsonld_files)}"
     rst_files = sorted(p.relative_to(ROOT / "source").as_posix() for p in (ROOT / "source").rglob("*.rst"))
     assert rst_files == [
         "bread-baking/index.rst",
@@ -55,12 +56,13 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
     idx_payload = json.loads(
         (build_dir / "html" / "_static" / "doxtr-recipes-index.json").read_text(encoding="utf-8")
     )
-    assert idx_payload["count"] == 12
+    assert idx_payload["count"] == 13
     titles = {r["title"] for r in idx_payload["recipes"]}
     assert "Country Sourdough Boule" in titles
     assert "Risotto alla Milanese" in titles
     assert "Spaghetti Bolognese" in titles
     assert "Baked Shakshuka with Feta & Za'atar" in titles
+    assert "Hildabrötchen" in titles
 
     # Exported JSON-LD download files for every recipe + schema.org/Recipe link
     recipes_dir = build_dir / "html" / "_static" / "recipes"
@@ -97,7 +99,7 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
     assert "152 kcal" in spag_html
     assert "data-saffron-nutr-breakdown" in spag_html
 
-    # Preserved Lemons & Salsa Verde has NO manual nutrition block -> auto-calculated!
+    # Preserved Lemons & Salsa Verde + Hildabrötchen have NO manual nutrition block -> auto-calculated!
     pl_html = (build_dir / "html" / "desserts-pantry" / "preserved-lemons-salsa-verde.html").read_text(encoding="utf-8")
     assert "data-saffron-nutrition" in pl_html
     assert "data-saffron-nutr-source" in pl_html
@@ -106,6 +108,14 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
     assert pl_jsonld.get("nutrition", {}).get("@type") == "NutritionInformation"
     assert "calories" in pl_jsonld["nutrition"].get("calories", "")
     assert any(p.get("name") == "nutritionSource" for p in pl_jsonld.get("additionalProperty", []))
+
+    hilda_html = (build_dir / "html" / "desserts-pantry" / "hildabroetchen.html").read_text(encoding="utf-8")
+    assert "Hildabrötchen" in hilda_html
+    assert "data-saffron-nutrition" in hilda_html
+    assert "data-saffron-nutr-breakdown" in hilda_html
+    hilda_jsonld = json.loads((recipes_dir / "hildabroetchen.jsonld").read_text(encoding="utf-8"))
+    assert hilda_jsonld.get("nutrition", {}).get("@type") == "NutritionInformation"
+    assert "calories" in hilda_jsonld["nutrition"].get("calories", "")
 
     # EPUB zero-JS + XML + per-100g check
     epub_path = build_dir / "epub" / "doxkitchen.epub"
@@ -141,3 +151,9 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
             )
             assert "Per 100 g (mixed)" in pl_xhtml
             assert "Auto-calculated from ingredients" in pl_xhtml
+            hilda_xhtml = next(
+                zf.read(n).decode("utf-8") for n in names if n.endswith("hildabroetchen.xhtml")
+            )
+            assert "Hildabrötchen" in hilda_xhtml
+            assert "Per 100 g (mixed)" in hilda_xhtml
+            assert "Auto-calculated from ingredients" in hilda_xhtml

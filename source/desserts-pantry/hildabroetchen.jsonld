@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "hildabroetchen",
+  "name": "Hildabrötchen",
+  "description": "Traditional Baden pale buttery shortbread sandwich cookies filled with glowing quince jelly and topped with a crisp, tart lemon sugar glaze. They taste best after resting 2 to 3 days in a cookie tin.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-24",
+  "recipeYield": "40 cookies",
+  "prepTime": "PT45M",
+  "cookTime": "PT12M",
+  "totalTime": "PT12H57M",
+  "recipeCategory": "Desserts",
+  "recipeCuisine": "German",
+  "suitableForDiet": [
+    "https://schema.org/VegetarianDiet"
+  ],
+  "keywords": "cookies, christmas, german, shortbread, quince, baking, lemon-glaze",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/hildabroetchen.jpg",
+    "caption": "Pale buttery Hildabrötchen sandwich cookies with glossy lemon icing and glowing quince jelly centers"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5.0,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "750 g all-purpose flour",
+    "375 g unsalted butter, cold and cubed",
+    "315 g granulated sugar",
+    "250 g quince jelly, e.g. Bonne Maman",
+    "37.5 ml freshly squeezed lemon juice, or lemon juice concentrate (3/4 of 50 ml liquid)",
+    "12.5 ml water, (1/4 of 50 ml liquid)",
+    "200 g powdered sugar, or as needed for a thick, smooth glaze"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Mix the flour, cold cubed butter, and granulated sugar into a smooth shortbread dough. Wrap tightly and chill thoroughly, ideally overnight."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roll the chilled dough out to 4-6 mm thickness and cut out cookies. Punch an additional small round hole in the center of half the cookies to form the top lids."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bake the cookies on parchment-lined sheets at 175 °C (top and bottom heat) for 12 min — do not let them brown; they should stay pale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Immediately after removing the bottom cookies from the oven while they are still warm, smooth them with the back of a spoon and press a small indentation into the center of each bottom (this only works while warm). Spread the bottoms with quince jelly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk 37.5 ml lemon juice and 12.5 ml water together, then gradually stir in powdered sugar until a thick, smooth, pourable glaze forms. As soon as the top lids finish baking, dip their upper sides into the lemon glaze while still warm, then gently press each glazed lid onto a jelly-coated bottom cookie."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "After about 5 min, use a spoon to fill the center cutout of each assembled cookie with a little extra quince jelly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Leave the finished cookies uncovered on the table overnight to cool and set completely before transferring them to a cookie tin."
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "storage",
+      "name": "Resting & Storage",
+      "text": "Once dried overnight, layer the cookies into an airtight cookie tin. Hildabrötchen develop their best tender texture and flavor after resting at least 2 to 3 days in the tin."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Rolling pin" },
+    { "@type": "HowToTool", "name": "Round cookie cutters (plus small center cutter)" },
+    { "@type": "HowToTool", "name": "Rimmed baking sheets with parchment paper" },
+    { "@type": "HowToTool", "name": "Teaspoon (for shaping warm centers & filling jelly)" },
+    { "@type": "HowToTool", "name": "Cookie tin" }
+  ],
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Traditional Baden shortbread sandwich cookies with quince jelly and tart lemon glaze" },
+    { "@type": "PropertyValue", "name": "restTime", "value": "PT12H" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "Winter" },
+    { "@type": "PropertyValue", "name": "ovenTemperature", "value": "175 °C" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Cookie Dough\", \"count\": 3}, {\"name\": \"Filling\", \"count\": 1}, {\"name\": \"Lemon Icing\", \"count\": 3}]"
+    }
+  ]
+}
