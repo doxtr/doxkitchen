@@ -5,6 +5,6 @@ Naturally leavened hearth loaves and fragrant enriched morning pastries.
 
 .. toctree::
    :maxdepth: 1
+   :glob:
 
-   country-sourdough
-   cardamom-saffron-buns
+   *

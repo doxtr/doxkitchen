@@ -5,8 +5,6 @@ Golden saffron risotto, crisp roast chicken, and glossy weeknight grain bowls.
 
 .. toctree::
    :maxdepth: 1
+   :glob:
 
-   risotto-alla-milanese
-   spaghetti-bolognese
-   herb-roast-chicken
-   miso-eggplant-bowl
+   *

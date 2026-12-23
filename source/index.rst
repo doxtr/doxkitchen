@@ -14,6 +14,10 @@ their ingredients using a bundled USDA FoodData Central base catalog plus
 project ``pantry.json`` overrides — inspect or adjust any ingredient live in the
 nutrition card, or import USDA FoodData Central, BLS 4.0, or Open Food Facts
 data with ``doxtr-saffron nutrition``.
+To copy, tweak, or add your own dish, click **Remix** on any recipe (or drag the
+browser bookmarklet inside **Remix → Import** to pull a recipe from any blog),
+or run ``doxtr-saffron recipe import`` / ``fork`` and drop the ``.jsonld`` file
+straight into any chapter folder — no ``.rst`` wrapper needed.
 
 .. recipe-index::
    :title: Find Your Next Dish

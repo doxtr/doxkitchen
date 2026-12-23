@@ -31,6 +31,15 @@ def test_doxkitchen_sources_complete() -> None:
 
     jsonld_files = sorted((ROOT / "source").rglob("*.jsonld"))
     assert len(jsonld_files) == 12, f"Expected 12 .jsonld source recipes, got {len(jsonld_files)}"
+    rst_files = sorted(p.relative_to(ROOT / "source").as_posix() for p in (ROOT / "source").rglob("*.rst"))
+    assert rst_files == [
+        "bread-baking/index.rst",
+        "breakfast/index.rst",
+        "desserts-pantry/index.rst",
+        "index.rst",
+        "mains/index.rst",
+        "soups-salads/index.rst",
+    ], f"Expected zero redundant recipe .rst wrappers, got: {rst_files}"
     for jf in jsonld_files:
         data = json.loads(jf.read_text(encoding="utf-8"))
         assert data.get("@type") == "Recipe", f"Invalid @type in {jf}"
@@ -65,6 +74,10 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
         page_txt = page.read_text(encoding="utf-8")
         assert f"{rid}.jsonld" in page_txt
         assert "data-saffron-download-jsonld" in page_txt
+        assert f'data-saffron-remix-recipe="{rid}"' in page_txt
+        assert "doxtr-remix-modal" in page_txt
+        assert "doxtr-recipe-remix.js" in page_txt
+        assert "https://github.com/doxtr/doxkitchen" in page_txt
         assert "https://schema.org/Recipe" in page_txt
 
     # Downloads links + Service Worker on HTML root
@@ -108,6 +121,7 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
                         "doxtr-nutrition-mix.js",
                         "doxtr-saffron-sw.js",
                         "doxtr-recipe-finder.js",
+                        "doxtr-recipe-remix.js",
                     )
                 )
                 for n in names
@@ -118,6 +132,8 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
             spag_xhtml = next(
                 zf.read(n).decode("utf-8") for n in names if n.endswith("spaghetti-bolognese.xhtml")
             )
+            assert "data-saffron-remix-recipe" not in spag_xhtml
+            assert "doxtr-remix-modal" not in spag_xhtml
             assert "Per 100 g (mixed)" in spag_xhtml
             assert "152 kcal" in spag_xhtml
             pl_xhtml = next(

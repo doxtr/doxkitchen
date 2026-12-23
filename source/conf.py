@@ -3,8 +3,8 @@
 project = "The Saffron Table"
 copyright = "2026, DoxKitchen · Doxtr Saffron Showcase"
 author = "DoxKitchen Test Kitchen"
-version = "0.4.0"
-release = "0.4.0"
+version = "0.5.0"
+release = "0.5.0"
 language = "en"
 
 extensions = [
@@ -30,11 +30,15 @@ doxtr_theme_saffron_export_jsonld = True
 doxtr_theme_saffron_nutrition_mode = "auto"
 doxtr_theme_saffron_pantry = "pantry.json"
 doxtr_theme_saffron_show_logo = True
+doxtr_theme_saffron_native_jsonld = True
+doxtr_theme_saffron_contribute_url = "https://github.com/doxtr/doxkitchen"
+doxtr_theme_saffron_contribute_branch = "main"
+doxtr_theme_saffron_contribute_dir = "source"
 doxtr_theme_saffron_cookbook_meta = {
     "title": "The Saffron Table",
     "subtitle": "Seasonal Baking, Weeknight Mains & Pantry Classics — Scalable From Any Ingredient",
     "author": "DoxKitchen Test Kitchen",
-    "edition": "0.4",
+    "edition": "0.5",
     "date": "December 2026",
 }
 
