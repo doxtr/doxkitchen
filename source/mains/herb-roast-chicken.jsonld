@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "herb-roast-chicken",
+  "name": "Herb-Crusted Roast Chicken with Lemon & Garlic",
+  "description": "Effortless Sunday centerpiece rubbed with rosemary-thyme compound butter and roasted over halved lemons and sweet garlic bulbs.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-05",
+  "recipeYield": "4 portions",
+  "prepTime": "PT15M",
+  "cookTime": "PT1H10M",
+  "totalTime": "PT1H25M",
+  "recipeCategory": "Mains",
+  "recipeCuisine": "French",
+  "suitableForDiet": [
+    "https://schema.org/GlutenFreeDiet"
+  ],
+  "keywords": "roast, chicken, herbs, sunday, garlic",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/roast-chicken.jpg",
+    "caption": "Herb-crusted roast chicken with lemons and rosemary in a ceramic dish"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "1,6 kg whole free-range chicken, patted dry",
+    "60 g unsalted butter, softened",
+    "2 lemons, halved crosswise",
+    "2 heads garlic, halved horizontally",
+    "4 sprigs fresh rosemary",
+    "6 sprigs fresh thyme",
+    "2 tbsp extra-virgin olive oil",
+    "Flaky sea salt & black pepper, to taste"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Dry the chicken thoroughly with paper towels and season generously inside and out with salt and black pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mash softened butter with finely chopped rosemary and thyme leaves, then rub under and over the breast skin."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Nestle halved lemons and garlic heads in a ceramic roasting dish, drizzle with 2 tbsp olive oil, and set the chicken on top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roast at 205 °C for 1 h 10 min until skin is deeply bronzed and the thickest thigh registers 74 °C."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rest uncovered for 15 min before carving, spooning roasted lemon pan juices over every slice."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Ceramic roasting dish" },
+    { "@type": "HowToTool", "name": "Instant-read thermometer" },
+    { "@type": "HowToTool", "name": "Carving knife" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per portion (280 g)",
+    "calories": "540 calories",
+    "proteinContent": "44 g",
+    "carbohydrateContent": "6 g",
+    "fatContent": "37 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Crisp golden skin over juicy herb-basted meat and jammy citrus" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "All Year" },
+    { "@type": "PropertyValue", "name": "ovenTemperature", "value": "205 °C" }
+  ]
+}

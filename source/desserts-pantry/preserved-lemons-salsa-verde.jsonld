@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "preserved-lemons-salsa-verde",
+  "name": "Preserved Meyer Lemons & Herb Salsa Verde",
+  "description": "Effortless salt-cured pantry citrus paired with a punchy Mediterranean salsa verde you can spoon over roasted chicken, bowls, or sourdough toast.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-11-28",
+  "recipeYield": "1 jar",
+  "prepTime": "PT15M",
+  "totalTime": "P21DT15M",
+  "recipeCategory": "Pantry",
+  "recipeCuisine": "Moroccan",
+  "suitableForDiet": [
+    "https://schema.org/VeganDiet",
+    "https://schema.org/GlutenFreeDiet",
+    "https://schema.org/LowLactoseDiet"
+  ],
+  "keywords": "pantry, lemon, make-ahead, quick, herbs",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/pantry-lemons.jpg",
+    "caption": "Glass jar of preserved Meyer lemons beside ceramic bowl of green salsa verde"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.8,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "6 organic Meyer lemons, scrubbed",
+    "90 g coarse sea salt",
+    "2 bay leaves",
+    "1 tsp coriander seeds",
+    "60 g fresh flat-leaf parsley, finely chopped",
+    "30 g fresh mint leaves, finely chopped",
+    "2 tbsp drained capers, chopped",
+    "1 clove garlic, grated",
+    "120 ml extra-virgin olive oil",
+    "1 tbsp preserved lemon rind, minced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Quarter each lemon lengthwise from the top, stopping 1 cm above the stem end. Pack every cut generously with sea salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Press salted lemons tightly into a clean mason jar with bay leaves and coriander seeds, releasing juices to submerge completely. Seal and cure for 21 d, shaking gently every few days."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "For the salsa verde, stir together chopped parsley, mint, capers, grated garlic, minced preserved lemon rind, and 120 ml olive oil. Rest 10 min before serving."
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "storage",
+      "name": "Storage",
+      "text": "Preserved lemons keep refrigerated for 12 months. Keep herb salsa verde topped with a thin film of olive oil for up to 5 days."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Sterilized 500 ml mason jar" },
+    { "@type": "HowToTool", "name": "Chef's knife" }
+  ],
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Two bright flavor builders for salads, roasts & grain bowls" },
+    { "@type": "PropertyValue", "name": "restTime", "value": "P21D" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "Winter" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Preserved Lemons\", \"count\": 4}, {\"name\": \"Herb Salsa Verde\", \"count\": 6}]"
+    }
+  ]
+}

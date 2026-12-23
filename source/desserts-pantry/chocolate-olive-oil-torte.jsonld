@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "chocolate-olive-oil-torte",
+  "name": "Dark Chocolate & Olive Oil Torte",
+  "description": "Deeply rich dinner-party torte made with fruity extra-virgin olive oil, espresso, and dark 70% chocolate — naturally gluten-free and even better the next day.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-19",
+  "recipeYield": "8 slices",
+  "prepTime": "PT15M",
+  "cookTime": "PT35M",
+  "totalTime": "PT50M",
+  "recipeCategory": "Desserts",
+  "recipeCuisine": "Mediterranean",
+  "suitableForDiet": [
+    "https://schema.org/VegetarianDiet",
+    "https://schema.org/GlutenFreeDiet"
+  ],
+  "keywords": "chocolate, cake, dessert, dinner-party, olive-oil",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/chocolate-torte.jpg",
+    "caption": "Slice of dark chocolate olive oil torte with glossy ganache and figs"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5.0,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "200 g dark chocolate (70%), finely chopped",
+    "150 ml extra-virgin olive oil, fruity & mild",
+    "60 ml freshly brewed espresso, warm",
+    "150 g caster sugar",
+    "4 large eggs, separated",
+    "40 g almond flour",
+    "1/2 tsp flaky sea salt",
+    "100 g dark chocolate (70%), finely chopped",
+    "100 ml heavy cream",
+    "Fresh figs & flaky salt, for serving"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Melt 200 g dark chocolate gently with olive oil and warm espresso until satin smooth. Cool for 5 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk egg yolks with 100 g caster sugar, fold in almond flour, salt, and the warm chocolate base."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whip egg whites with the remaining sugar to soft glossy peaks. Gently fold into the batter in three additions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour into a lined 20 cm springform tin and bake at 175 °C for 35 min until the rim is set and the center trembles slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bring cream just to a simmer, pour over chopped ganache chocolate, rest 2 min, stir until mirror-glossy, and spread over the cooled torte."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "20 cm springform pan" },
+    { "@type": "HowToTool", "name": "Heatproof bowl & saucepan" },
+    { "@type": "HowToTool", "name": "Hand mixer or stand mixer" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per slice (105 g)",
+    "calories": "430 calories",
+    "carbohydrateContent": "31 g",
+    "proteinContent": "6 g",
+    "fatContent": "32 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Naturally flourless bitter-chocolate cake with glossy ganache" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "All Year" },
+    { "@type": "PropertyValue", "name": "ovenTemperature", "value": "175 °C" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Torte Batter\", \"count\": 7}, {\"name\": \"Glossy Ganache Glaze\", \"count\": 3}]"
+    }
+  ]
+}

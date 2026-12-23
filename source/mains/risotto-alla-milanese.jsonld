@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "risotto-alla-milanese",
+  "name": "Risotto alla Milanese",
+  "description": "Our signature saffron dish: toasted Carnaroli rice slowly coaxed to creamy perfection with saffron-steeped stock, dry white wine, cold butter, and Parmigiano.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-21",
+  "recipeYield": "4 portions",
+  "prepTime": "PT10M",
+  "cookTime": "PT25M",
+  "totalTime": "PT35M",
+  "recipeCategory": "Mains",
+  "recipeCuisine": "Italian",
+  "suitableForDiet": [
+    "https://schema.org/GlutenFreeDiet"
+  ],
+  "keywords": "saffron, risotto, rice, comfort, dinner-party",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/risotto.jpg",
+    "caption": "Golden Risotto alla Milanese with saffron threads and Parmigiano"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5.0,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "0,5 g saffron threads, gently crumbled",
+    "1,2 l chicken or vegetable stock, kept barely simmering",
+    "320 g Carnaroli rice, or Arborio",
+    "1 large shallot, finely minced",
+    "150 ml dry white wine",
+    "60 g cold unsalted butter, cubed",
+    "80 g Parmigiano-Reggiano, finely grated",
+    "2 tbsp extra-virgin olive oil",
+    "Sea salt, to taste"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Steep saffron threads in a warm ladleful of stock for 10 min to unlock full aroma and color."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sweat minced shallot in 2 tbsp olive oil over gentle heat for 4 min without browning. Add 320 g Carnaroli rice and toast until translucent at the edges, about 2 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Deglaze with dry white wine and stir until nearly absorbed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add hot stock one ladle at a time, stirring often, for 18 min until rice is tender with a delicate al dente core. Stir in the saffron infusion halfway through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove from heat, rest 1 min, then vigorously beat in cold butter and grated Parmigiano until glossy and wavelike (all'onda). Serve immediately on warmed plates."
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "pairing",
+      "name": "Serving & Pairing",
+      "text": "Pair with a crisp mineral Lugana or Pinot Grigio, or serve alongside braised osso buco."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Heavy-bottomed sauté pan" },
+    { "@type": "HowToTool", "name": "Saucepan for simmering stock" },
+    { "@type": "HowToTool", "name": "Wooden spoon" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per portion (360 g)",
+    "calories": "495 calories",
+    "carbohydrateContent": "64 g",
+    "proteinContent": "13 g",
+    "fatContent": "19 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Luminous saffron Carnaroli rice finished all'onda" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Intermediate" },
+    { "@type": "PropertyValue", "name": "season", "value": "Winter" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Infusion & Base\", \"count\": 5}, {\"name\": \"Mantecatura\", \"count\": 4}]"
+    }
+  ]
+}

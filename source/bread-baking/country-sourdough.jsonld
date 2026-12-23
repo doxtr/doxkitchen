@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "country-sourdough",
+  "name": "Country Sourdough Boule",
+  "description": "High-hydration artisan boule built around simple baker's percentages. Try changing flour from 1 kg to 1,5 kg (or 750 g) to rescale every ingredient and inline amount instantly.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-18",
+  "recipeYield": "2 loaves",
+  "prepTime": "PT30M",
+  "cookTime": "PT45M",
+  "totalTime": "PT15H15M",
+  "recipeCategory": "Bread & Baking",
+  "recipeCuisine": "Artisan",
+  "suitableForDiet": [
+    "https://schema.org/VeganDiet",
+    "https://schema.org/LowLactoseDiet"
+  ],
+  "keywords": "sourdough, flour, weekend, bread",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/sourdough.jpg",
+    "caption": "Sliced artisan country sourdough boule on a wooden cutting board"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "1 kg strong bread flour, unbleached (try typing 1,5 or 750 g)",
+    "680 ml warm water, 28 °C",
+    "200 g active sourdough starter, fed 4–6 hours prior",
+    "22 g fine sea salt",
+    "100 g stoneground spelt flour",
+    "Rice flour, for dusting the banneton"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a large mixing bowl, combine the flour with 620 ml warm water until no dry patches remain. Cover and autolyse for 45 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dimple in the sourdough starter, fine sea salt, spelt flour, and remaining 60 ml water. Fold with wet hands until glossy and cohesive."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Perform four sets of gentle coil folds spaced 30 min apart until the dough feels airy, holds its shape, and shows fine bubbles along the sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Turn onto a lightly floured surface, divide into two rounds, rest 20 min, shape tightly into boules, and cold-proof in dusted bannetons overnight for 12 h."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a Dutch oven inside your oven at 245 °C for 40 min. Score each boule with a sharp lame, mist lightly with water, and bake covered for 20 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the lid, lower oven to 225 °C, and bake another 25 min until deeply mahogany. Cool on a wire rack for at least 1 h before slicing."
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "tip",
+      "name": "Baker's Tip — Limited on Starter?",
+      "text": "If you only have 120 g starter left in the jar, type 120 directly into the starter row above and the entire loaf rescales cleanly without losing your 68% hydration ratio."
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "storage",
+      "name": "Storage",
+      "text": "Store cut-side down on a wooden board for up to 3 days, or slice and freeze wrapped tightly for up to 2 months."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Cast-iron Dutch oven (5 qt)" },
+    { "@type": "HowToTool", "name": "Two round bannetons" },
+    { "@type": "HowToTool", "name": "Kitchen scale" },
+    { "@type": "HowToTool", "name": "Bench scraper & bread lame" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per thick slice (60 g)",
+    "calories": "195 calories",
+    "carbohydrateContent": "39 g",
+    "proteinContent": "7 g",
+    "fatContent": "1 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Slow-fermented hearth loaf with blistered golden crust" },
+    { "@type": "PropertyValue", "name": "restTime", "value": "PT14H" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Intermediate" },
+    { "@type": "PropertyValue", "name": "season", "value": "All Year" },
+    { "@type": "PropertyValue", "name": "ovenTemperature", "value": "245 °C" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Leavened Dough\", \"count\": 4}, {\"name\": \"Optional Whole Grain Blend\", \"count\": 2}]"
+    }
+  ]
+}

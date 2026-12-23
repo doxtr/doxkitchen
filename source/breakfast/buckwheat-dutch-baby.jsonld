@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "buckwheat-dutch-baby",
+  "name": "Buckwheat Dutch Baby with Roasted Plums",
+  "description": "Nutty whole-grain Dutch baby using US cup & tablespoon measures — toggle Metric or US in the toolbar to switch seamlessly.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-08",
+  "recipeYield": "4 portions",
+  "prepTime": "PT10M",
+  "cookTime": "PT22M",
+  "totalTime": "PT32M",
+  "recipeCategory": "Breakfast",
+  "recipeCuisine": "European",
+  "suitableForDiet": [
+    "https://schema.org/VegetarianDiet"
+  ],
+  "keywords": "brunch, skillet, fruit, eggs, weekend",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/dutch-baby.jpg",
+    "caption": "Puffy buckwheat Dutch baby pancake with roasted plums and ricotta"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.7,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "3 large eggs, room temperature",
+    "1/2 cup whole milk, room temperature",
+    "1/3 cup buckwheat flour",
+    "1/3 cup all-purpose flour",
+    "2 tbsp granulated sugar",
+    "3 tbsp unsalted butter",
+    "4 ripe plums, halved and pitted",
+    "2 tbsp wildflower honey",
+    "1/2 cup fresh ricotta",
+    "Fresh mint leaves, for serving"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place a cast-iron skillet in the cold oven and preheat to 220 °C. Whisk eggs, 1/2 cup milk, both flours, and sugar until silky smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully drop 3 tbsp butter into the screaming-hot skillet until foaming, swirl to coat, add halved plums cut-side down for 2 min, then pour in the batter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bake undisturbed for 20 min until dramatically puffed and deeply golden at the rim."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top with cool ricotta, drizzle warmly with honey, scatter fresh mint, and serve immediately."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "26 cm cast-iron skillet" },
+    { "@type": "HowToTool", "name": "Whisk & blending pitcher" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per portion (185 g)",
+    "calories": "310 calories",
+    "proteinContent": "11 g",
+    "carbohydrateContent": "32 g",
+    "fatContent": "16 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Sky-high cast-iron popover pancake with honeyed stone fruit" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "Autumn" },
+    { "@type": "PropertyValue", "name": "ovenTemperature", "value": "220 °C" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Batter\", \"count\": 6}, {\"name\": \"Topping\", \"count\": 4}]"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "spaghetti-bolognese",
+  "name": "Spaghetti Bolognese",
+  "description": "Combine 500 g cooked spaghetti with 375 g rich Bolognese ragù (875 g mixed total). Enter 135 g in the nutrition calculator below to see the exact calories, protein, carbs, and fat in your bowl — or review the automatic Per 100 g values in the PDF and EPUB editions.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-23",
+  "recipeYield": "4 portions",
+  "prepTime": "PT15M",
+  "cookTime": "PT1H15M",
+  "totalTime": "PT1H30M",
+  "recipeCategory": "Mains",
+  "recipeCuisine": "Italian",
+  "keywords": "pasta, ragu, comfort, meal-prep, mixed-nutrition",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/spaghetti-bolognese.jpg",
+    "caption": "Rustic Spaghetti Bolognese in a handmade stoneware bowl with Parmigiano curls"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "200 g dry bronze-die spaghetti, yields ~500 g cooked",
+    "1,5 l salted boiling water",
+    "250 g ground beef, 85/15 lean",
+    "1 tbsp extra-virgin olive oil",
+    "1 medium yellow onion, finely diced",
+    "1 carrot, finely diced",
+    "1 celery stalk, finely diced",
+    "2 cloves garlic, minced",
+    "300 g crushed San Marzano tomatoes",
+    "1 tbsp tomato paste",
+    "60 ml dry red wine",
+    "100 ml whole milk",
+    "Fine sea salt & black pepper, to taste"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Warm 1 tbsp olive oil in a wide Dutch oven. Soften onion, carrot, and celery over medium heat for 8 min until sweet and glossy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and tomato paste, cooking for 2 min, then crumble in 250 g ground beef and brown thoroughly until lightly caramelized."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Deglaze with 60 ml dry red wine and stir until absorbed. Add crushed tomatoes and simmer uncovered on low heat for 50 min (adding a splash of milk halfway through) until thick and yielding roughly 375 g of rich ragù."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, boil 200 g dry spaghetti in salted water for 9 min until just al dente. Drain well to yield roughly 500 g cooked pasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss all 500 g cooked spaghetti thoroughly with all 375 g Bolognese sauce (875 g mixed total). Weigh out your exact portion (for example 135 g) and enter it in the mixed nutrition calculator below!"
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "tip",
+      "name": "Weighing Leftovers & Mixed Portions",
+      "text": "Weigh the final combined pot after simmering if it reduced further — type the actual total weight into Total mixed weight and any Portion eaten (g) recalculates immediately. Click + Add to Mix Bowl to combine this dish with a side salad or extra Parmigiano."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Heavy-bottomed Dutch oven" },
+    { "@type": "HowToTool", "name": "Large pasta pot" },
+    { "@type": "HowToTool", "name": "Kitchen scale (for weighing cooked mix)" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per portion (219 g)",
+    "calories": "333 calories",
+    "proteinContent": "16 g",
+    "carbohydrateContent": "44 g",
+    "fatContent": "9.6 g"
+  },
+  "hasPart": [
+    {
+      "@type": "Recipe",
+      "name": "Cooked Spaghetti",
+      "recipeYield": "500 g",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "790 calories",
+        "proteinContent": "29 g",
+        "carbohydrateContent": "155 g",
+        "fatContent": "4.5 g"
+      }
+    },
+    {
+      "@type": "Recipe",
+      "name": "Bolognese Sauce",
+      "recipeYield": "375 g",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "540 calories",
+        "proteinContent": "36 g",
+        "carbohydrateContent": "21 g",
+        "fatContent": "34 g"
+      }
+    }
+  ],
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Slow-simmered beef ragù tossed with golden spaghetti — exact mixed nutrition per 100 g or any gram portion" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "All Year" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Cooked Spaghetti\", \"count\": 2}, {\"name\": \"Bolognese Sauce\", \"count\": 11}]"
+    }
+  ]
+}

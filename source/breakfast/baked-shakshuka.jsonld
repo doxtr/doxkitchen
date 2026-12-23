@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "baked-shakshuka",
+  "name": "Baked Shakshuka with Feta & Za'atar",
+  "description": "Quick 25-minute brunch favorite written for 2 portions — bump yield from 2 to 4 for guests, or rescale down if you only have 3 eggs in the fridge.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-10",
+  "recipeYield": "2 portions",
+  "prepTime": "PT10M",
+  "cookTime": "PT15M",
+  "totalTime": "PT25M",
+  "recipeCategory": "Breakfast",
+  "recipeCuisine": "Levantine",
+  "suitableForDiet": [
+    "https://schema.org/VegetarianDiet",
+    "https://schema.org/GlutenFreeDiet"
+  ],
+  "keywords": "quick, skillet, eggs, tomato, brunch",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/shakshuka.jpg",
+    "caption": "Baked shakshuka with eggs, feta, and herbs in a cast-iron skillet"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.8,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "2 tbsp extra-virgin olive oil",
+    "1 medium yellow onion, thinly sliced",
+    "1 red bell pepper, diced",
+    "3 cloves garlic, minced",
+    "1 tsp smoked paprika",
+    "1 tsp ground cumin",
+    "400 g crushed San Marzano tomatoes",
+    "4 large eggs",
+    "80 g sheep's milk feta, crumbled",
+    "1 tbsp za'atar",
+    "Fresh flat-leaf parsley, torn",
+    "Flaky sea salt & black pepper, to taste"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Warm 2 tbsp olive oil in a cast-iron skillet over medium heat. Sauté onion and bell pepper for 6 min until sweet and tender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in garlic, smoked paprika, and cumin for 1 min, then pour in crushed tomatoes and simmer until thickened slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Make wells in the sauce, crack in the eggs, scatter crumbled feta around them, and finish in a 200 °C oven for 8 min until whites are just set and yolks remain jammy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shower with za'atar, flaky salt, and fresh parsley. Serve bubbling straight from the skillet with crusty sourdough."
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "swap",
+      "name": "Ingredient Swap",
+      "text": "Swap feta for creamy goat cheese or add a spoonful of harissa into the tomatoes for extra warmth."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "24 cm cast-iron skillet" },
+    { "@type": "HowToTool", "name": "Wooden spoon" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per portion (340 g)",
+    "calories": "420 calories",
+    "proteinContent": "22 g",
+    "carbohydrateContent": "20 g",
+    "fatContent": "29 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Smoky spiced tomatoes with softly set eggs in one cast-iron skillet" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "Summer" },
+    { "@type": "PropertyValue", "name": "ovenTemperature", "value": "200 °C" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Skillet Base\", \"count\": 7}, {\"name\": \"Topping\", \"count\": 5}]"
+    }
+  ]
+}

@@ -29,6 +29,15 @@ def test_doxkitchen_sources_complete() -> None:
         p = ROOT / "source" / "images" / img
         assert p.is_file() and p.stat().st_size > 10_000, f"Missing or tiny image: {p}"
 
+    jsonld_files = sorted((ROOT / "source").rglob("*.jsonld"))
+    assert len(jsonld_files) == 12, f"Expected 12 .jsonld source recipes, got {len(jsonld_files)}"
+    for jf in jsonld_files:
+        data = json.loads(jf.read_text(encoding="utf-8"))
+        assert data.get("@type") == "Recipe", f"Invalid @type in {jf}"
+        assert "schema.org" in str(data.get("@context", "")), f"Missing schema.org @context in {jf}"
+        assert data.get("recipeIngredient"), f"Missing ingredients in {jf}"
+        assert data.get("recipeInstructions"), f"Missing instructions in {jf}"
+
 
 def test_doxkitchen_built_artifacts_if_present() -> None:
     build_dir = ROOT / "build"
@@ -43,6 +52,20 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
     assert "Risotto alla Milanese" in titles
     assert "Spaghetti Bolognese" in titles
     assert "Baked Shakshuka with Feta & Za'atar" in titles
+
+    # Exported JSON-LD download files for every recipe + schema.org/Recipe link
+    recipes_dir = build_dir / "html" / "_static" / "recipes"
+    for rec in idx_payload["recipes"]:
+        rid = rec["id"]
+        jf = recipes_dir / f"{rid}.jsonld"
+        assert jf.is_file(), f"Missing exported JSON-LD: {jf}"
+        exported = json.loads(jf.read_text(encoding="utf-8"))
+        assert exported.get("@type") == "Recipe"
+        page = build_dir / "html" / f"{rec['docname']}.html"
+        page_txt = page.read_text(encoding="utf-8")
+        assert f"{rid}.jsonld" in page_txt
+        assert "data-saffron-download-jsonld" in page_txt
+        assert "https://schema.org/Recipe" in page_txt
 
     # Downloads links + Service Worker on HTML root
     assert (build_dir / "html" / "doxtr-saffron-sw.js").is_file()

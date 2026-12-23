@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "butternut-squash-veloute",
+  "name": "Roasted Butternut Squash & Ginger Velouté",
+  "description": "Deeply caramelized roasted squash puréed with fresh ginger and coconut milk for a velvety plant-based bowl that keeps wonderfully all week.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-02",
+  "recipeYield": "4 portions",
+  "prepTime": "PT15M",
+  "cookTime": "PT35M",
+  "totalTime": "PT50M",
+  "recipeCategory": "Soups & Salads",
+  "recipeCuisine": "Seasonal",
+  "suitableForDiet": [
+    "https://schema.org/VeganDiet",
+    "https://schema.org/GlutenFreeDiet",
+    "https://schema.org/LowLactoseDiet"
+  ],
+  "keywords": "soup, make-ahead, squash, ginger, autumn",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/butternut-veloute.jpg",
+    "caption": "Velvety roasted butternut squash soup with pumpkin seeds and sage"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.8,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "1 kg butternut squash, peeled and cubed",
+    "2 shallots, quartered",
+    "30 g fresh ginger, peeled and sliced",
+    "1 l vegetable stock",
+    "200 ml full-fat coconut milk",
+    "2 tbsp extra-virgin olive oil",
+    "40 g toasted pumpkin seeds, for garnish",
+    "Fresh sage leaves, crisped in oil",
+    "Sea salt & nutmeg, to taste"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Toss cubed squash and shallots with 2 tbsp olive oil and salt. Roast at 205 °C for 25 min until edges caramelize nicely."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer to a pot with fresh ginger and 1 l vegetable stock. Simmer gently for 10 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend until completely silky, swirl in coconut milk and a pinch of nutmeg, and adjust seasoning."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ladle into warmed bowls and finish with toasted pumpkin seeds, crispy sage leaves, and olive oil."
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "storage",
+      "name": "Storage",
+      "text": "Keeps refrigerated for 4 days or freezes flat in portions for up to 3 months."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Rimmed baking sheet" },
+    { "@type": "HowToTool", "name": "Soup pot" },
+    { "@type": "HowToTool", "name": "Immersion or countertop blender" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per portion (330 g)",
+    "calories": "290 calories",
+    "proteinContent": "6 g",
+    "carbohydrateContent": "31 g",
+    "fatContent": "17 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Silky autumn soup brightened with toasted pepitas and crispy sage" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "Autumn" },
+    { "@type": "PropertyValue", "name": "ovenTemperature", "value": "205 °C" }
+  ]
+}

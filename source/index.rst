@@ -7,6 +7,8 @@ classics — curated in an editorial cookbook where **every ingredient quantity
 is live-editable**. Short on eggs? Half-bag of flour left? Just type what you
 have into any ingredient field (using `.` or `,`, or even another unit like
 *750 g* inside a *1 kg* field) and the entire recipe recalculates instantly.
+Every dish is stored in the open `schema.org/Recipe <https://schema.org/Recipe>`_
+JSON-LD standard and includes a downloadable ``.jsonld`` file for easy sharing.
 
 .. recipe-index::
    :title: Find Your Next Dish

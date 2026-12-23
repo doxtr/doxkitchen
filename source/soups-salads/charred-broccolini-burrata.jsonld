@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "charred-broccolini-burrata",
+  "name": "Charred Broccolini, Burrata & Preserved Lemon Salad",
+  "description": "Effortless 20-minute dinner-party salad pairing blistered broccolini with creamy burrata, preserved lemon peel, toasted almonds, and chili oil.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-12",
+  "recipeYield": "2 portions",
+  "prepTime": "PT8M",
+  "cookTime": "PT10M",
+  "totalTime": "PT18M",
+  "recipeCategory": "Soups & Salads",
+  "recipeCuisine": "Mediterranean",
+  "suitableForDiet": [
+    "https://schema.org/VegetarianDiet",
+    "https://schema.org/GlutenFreeDiet"
+  ],
+  "keywords": "quick, salad, burrata, lemon, skillet",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/broccolini-burrata.jpg",
+    "caption": "Charred broccolini salad with torn burrata and preserved lemon"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "300 g broccolini, trimmed",
+    "2 balls fresh burrata, room temperature",
+    "30 g toasted slivered almonds",
+    "2 tbsp preserved lemon rind, finely julienned",
+    "2 tbsp extra-virgin olive oil",
+    "1 clove garlic, finely grated",
+    "Chili flakes & flaky sea salt, to taste"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a heavy skillet until smoking hot. Toss broccolini with olive oil and char undisturbed for 4 min, then turn and cook 4 min more until tender-crisp and smoky."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove from heat and immediately toss with grated garlic and preserved lemon peel."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Tear fresh burrata across a shallow platter, pile warm broccolini alongside, scatter toasted almonds, chili flakes, and flaky sea salt."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Heavy cast-iron skillet" },
+    { "@type": "HowToTool", "name": "Shallow serving platter" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per portion (240 g)",
+    "calories": "430 calories",
+    "proteinContent": "19 g",
+    "carbohydrateContent": "13 g",
+    "fatContent": "34 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Smoky market greens over cool torn burrata and bright citrus" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Easy" },
+    { "@type": "PropertyValue", "name": "season", "value": "Spring" }
+  ]
+}

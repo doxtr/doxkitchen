@@ -1,0 +1,103 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "identifier": "cardamom-saffron-buns",
+  "name": "Cardamom & Saffron Morning Buns",
+  "description": "Soft saffron-tinted brioche dough swirled with freshly cracked green cardamom, cultured butter, and orange zest.",
+  "author": {
+    "@type": "Person",
+    "name": "DoxKitchen Test Kitchen"
+  },
+  "datePublished": "2026-12-14",
+  "recipeYield": "12 buns",
+  "prepTime": "PT35M",
+  "cookTime": "PT16M",
+  "totalTime": "PT3H21M",
+  "recipeCategory": "Bread & Baking",
+  "recipeCuisine": "Nordic",
+  "suitableForDiet": [
+    "https://schema.org/VegetarianDiet"
+  ],
+  "keywords": "saffron, cardamom, brunch, baking, flour",
+  "image": {
+    "@type": "ImageObject",
+    "url": "../images/cardamom-buns.jpg",
+    "caption": "Golden knotted cardamom and saffron morning buns on parchment"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5.0,
+    "ratingCount": 1
+  },
+  "recipeIngredient": [
+    "500 g bread flour",
+    "300 ml whole milk, lukewarm",
+    "0,5 g saffron threads, crushed with 1 tsp sugar",
+    "80 g unsalted butter, softened",
+    "70 g caster sugar",
+    "7 g instant yeast",
+    "6 g fine sea salt",
+    "1 large egg",
+    "100 g cultured butter, very soft",
+    "85 g dark brown sugar",
+    "12 g freshly ground green cardamom",
+    "1 tsp orange zest",
+    "60 ml water",
+    "60 g caster sugar",
+    "Pearl sugar, for sprinkling"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Steep the crushed saffron threads in 300 ml lukewarm milk for 15 min until luminous golden amber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mix saffron milk, flour, yeast, sugar, egg, and salt in a stand mixer. Add softened butter a piece at a time and knead for 10 min until silky. Proof 1 h 30 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roll dough into a rectangle, spread the cardamom butter filling evenly, fold into thirds, cut into 12 strips, twist, and coil into knots. Proof 45 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Brush with egg wash, scatter pearl sugar, and bake at 200 °C for 16 min until puffed and bronzed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Simmer syrup ingredients for 2 min and brush generously over the warm buns the moment they leave the oven."
+    },
+    {
+      "@type": "HowToTip",
+      "additionalType": "make-ahead",
+      "name": "Make Ahead",
+      "text": "Shape the knots on parchment, cover tightly, and refrigerate overnight. Let rise at room temperature for 1 h before baking."
+    }
+  ],
+  "tool": [
+    { "@type": "HowToTool", "name": "Stand mixer with dough hook" },
+    { "@type": "HowToTool", "name": "Mortar and pestle" },
+    { "@type": "HowToTool", "name": "Two rimmed baking sheets" },
+    { "@type": "HowToTool", "name": "Pastry brush" }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "per bun (95 g)",
+    "calories": "345 calories",
+    "carbohydrateContent": "44 g",
+    "proteinContent": "6 g",
+    "fatContent": "16 g"
+  },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "subtitle", "value": "Fragrant Scandinavian twisted knots glazed with pearl sugar" },
+    { "@type": "PropertyValue", "name": "restTime", "value": "PT2H30M" },
+    { "@type": "PropertyValue", "name": "difficulty", "value": "Intermediate" },
+    { "@type": "PropertyValue", "name": "season", "value": "Winter" },
+    { "@type": "PropertyValue", "name": "ovenTemperature", "value": "200 °C" },
+    {
+      "@type": "PropertyValue",
+      "name": "ingredientGroups",
+      "value": "[{\"name\": \"Saffron Brioche Dough\", \"count\": 8}, {\"name\": \"Cardamom Butter Filling\", \"count\": 4}, {\"name\": \"Sugar Syrup Glaze\", \"count\": 3}]"
+    }
+  ]
+}
