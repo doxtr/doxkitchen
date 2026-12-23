@@ -9,6 +9,11 @@ have into any ingredient field (using `.` or `,`, or even another unit like
 *750 g* inside a *1 kg* field) and the entire recipe recalculates instantly.
 Every dish is stored in the open `schema.org/Recipe <https://schema.org/Recipe>`_
 JSON-LD standard and includes a downloadable ``.jsonld`` file for easy sharing.
+Recipes without manual nutrition facts are calculated automatically offline from
+their ingredients using a bundled USDA FoodData Central base catalog plus
+project ``pantry.json`` overrides — inspect or adjust any ingredient live in the
+nutrition card, or import USDA FoodData Central, BLS 4.0, or Open Food Facts
+data with ``doxtr-saffron nutrition``.
 
 .. recipe-index::
    :title: Find Your Next Dish

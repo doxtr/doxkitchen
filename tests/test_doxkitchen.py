@@ -82,6 +82,17 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
     spag_html = (build_dir / "html" / "mains" / "spaghetti-bolognese.html").read_text(encoding="utf-8")
     assert "../_static/downloads/doxkitchen-light.pdf" in spag_html
     assert "152 kcal" in spag_html
+    assert "data-saffron-nutr-breakdown" in spag_html
+
+    # Preserved Lemons & Salsa Verde has NO manual nutrition block -> auto-calculated!
+    pl_html = (build_dir / "html" / "desserts-pantry" / "preserved-lemons-salsa-verde.html").read_text(encoding="utf-8")
+    assert "data-saffron-nutrition" in pl_html
+    assert "data-saffron-nutr-source" in pl_html
+    assert "data-saffron-nutr-breakdown" in pl_html
+    pl_jsonld = json.loads((recipes_dir / "preserved-lemons-salsa-verde.jsonld").read_text(encoding="utf-8"))
+    assert pl_jsonld.get("nutrition", {}).get("@type") == "NutritionInformation"
+    assert "calories" in pl_jsonld["nutrition"].get("calories", "")
+    assert any(p.get("name") == "nutritionSource" for p in pl_jsonld.get("additionalProperty", []))
 
     # EPUB zero-JS + XML + per-100g check
     epub_path = build_dir / "epub" / "doxkitchen.epub"
@@ -109,3 +120,8 @@ def test_doxkitchen_built_artifacts_if_present() -> None:
             )
             assert "Per 100 g (mixed)" in spag_xhtml
             assert "152 kcal" in spag_xhtml
+            pl_xhtml = next(
+                zf.read(n).decode("utf-8") for n in names if n.endswith("preserved-lemons-salsa-verde.xhtml")
+            )
+            assert "Per 100 g (mixed)" in pl_xhtml
+            assert "Auto-calculated from ingredients" in pl_xhtml

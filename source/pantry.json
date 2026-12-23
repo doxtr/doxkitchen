@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "source": "DoxKitchen Pantry",
+  "aliases": {
+    "san marzano tomatoes": "crushed-tomatoes",
+    "crushed san marzano tomatoes": "crushed-tomatoes",
+    "carnaroli rice": "arborio-rice"
+  },
+  "skip": [],
+  "ingredients": [
+    {
+      "id": "meyer-lemon",
+      "name": "Meyer lemon, fresh, whole scrubbed",
+      "aliases": ["meyer lemon", "meyer lemons", "organic meyer lemon", "organic meyer lemons"],
+      "category": "Citrus",
+      "per_100g": {
+        "calories": 29,
+        "proteinContent": 1.1,
+        "carbohydrateContent": 9.3,
+        "fatContent": 0.3,
+        "saturatedFatContent": 0.04,
+        "fiberContent": 2.8,
+        "sugarContent": 2.5,
+        "sodiumContent": 2,
+        "cholesterolContent": 0
+      },
+      "density_g_per_ml": 1.0,
+      "portions": { "unit": 70.0, "medium": 70.0 }
+    },
+    {
+      "id": "preserved-lemon-rind",
+      "name": "Preserved lemon rind, salt-cured",
+      "aliases": ["preserved lemon rind", "preserved lemon", "preserved lemon peel"],
+      "category": "Pantry",
+      "per_100g": {
+        "calories": 47,
+        "proteinContent": 1.5,
+        "carbohydrateContent": 16.0,
+        "fatContent": 0.3,
+        "saturatedFatContent": 0.04,
+        "fiberContent": 10.6,
+        "sugarContent": 2.5,
+        "sodiumContent": 2200,
+        "cholesterolContent": 0
+      },
+      "density_g_per_ml": 0.6,
+      "portions": { "tbsp": 9.0, "tsp": 3.0 }
+    },
+    {
+      "id": "sourdough-starter",
+      "name": "Active sourdough starter (100% hydration)",
+      "aliases": ["sourdough starter", "active sourdough starter", "levain"],
+      "category": "Baking",
+      "per_100g": {
+        "calories": 182,
+        "proteinContent": 5.2,
+        "carbohydrateContent": 38.2,
+        "fatContent": 0.5,
+        "saturatedFatContent": 0.08,
+        "fiberContent": 1.3,
+        "sugarContent": 0.2,
+        "sodiumContent": 1,
+        "cholesterolContent": 0
+      },
+      "density_g_per_ml": 0.95,
+      "portions": { "cup": 225.0, "tbsp": 15.0 }
+    },
+    {
+      "id": "zaatar",
+      "name": "Za'atar herb & sesame blend",
+      "aliases": ["za'atar", "zaatar", "zatar"],
+      "category": "Spices & Herbs",
+      "per_100g": {
+        "calories": 330,
+        "proteinContent": 10.0,
+        "carbohydrateContent": 52.0,
+        "fatContent": 12.0,
+        "saturatedFatContent": 2.0,
+        "fiberContent": 20.0,
+        "sugarContent": 2.0,
+        "sodiumContent": 480,
+        "cholesterolContent": 0
+      },
+      "density_g_per_ml": 0.47,
+      "portions": { "tbsp": 7.0, "tsp": 2.3 }
+    }
+  ]
+}

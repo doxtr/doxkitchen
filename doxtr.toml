@@ -1,6 +1,6 @@
 [project]
 name = "doxkitchen"
-version = "0.3.0"
+version = "0.4.0"
 source_dir = "source"
 build_dir = "build"
 latex_name = "doxkitchen"
