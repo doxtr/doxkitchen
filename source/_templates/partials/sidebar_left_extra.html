@@ -1,0 +1,32 @@
+{%- if doxkitchen_downloads_enabled %}
+<section class="dox-downloads-box" aria-label="Download PDF and EPUB editions">
+  <h3 class="dox-downloads-heading">Offline Editions</h3>
+  <ul class="dox-downloads-list">
+    <li>
+      <a href="{{ pathto('_static/downloads/doxkitchen-light.pdf', 1)|e }}" download>
+        <span class="dox-dl-tag">PDF</span> Light Edition
+      </a>
+    </li>
+    <li>
+      <a href="{{ pathto('_static/downloads/doxkitchen-dark.pdf', 1)|e }}" download>
+        <span class="dox-dl-tag">PDF</span> Dark Edition
+      </a>
+    </li>
+    <li>
+      <a href="{{ pathto('_static/downloads/doxkitchen.epub', 1)|e }}" download>
+        <span class="dox-dl-tag">EPUB</span> Adaptive (Auto)
+      </a>
+    </li>
+    <li>
+      <a href="{{ pathto('_static/downloads/doxkitchen-light.epub', 1)|e }}" download>
+        <span class="dox-dl-tag">EPUB</span> Light Edition
+      </a>
+    </li>
+    <li>
+      <a href="{{ pathto('_static/downloads/doxkitchen-dark.epub', 1)|e }}" download>
+        <span class="dox-dl-tag">EPUB</span> Dark Edition
+      </a>
+    </li>
+  </ul>
+</section>
+{%- endif %}

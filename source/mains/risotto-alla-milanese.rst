@@ -51,6 +51,7 @@ Risotto alla Milanese
 
    .. nutrition::
       :per: per portion
+      :serving-weight: 360 g
 
       Calories | 495 kcal
       Carbs | 64 g

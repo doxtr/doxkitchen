@@ -53,6 +53,7 @@ Country Sourdough Boule
 
    .. nutrition::
       :per: per thick slice
+      :serving-weight: 60 g
 
       Calories | 195 kcal
       Carbs | 39 g

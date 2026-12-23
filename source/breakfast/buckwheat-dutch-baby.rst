@@ -50,6 +50,7 @@ Buckwheat Dutch Baby with Roasted Plums
 
    .. nutrition::
       :per: per portion
+      :serving-weight: 185 g
 
       Calories | 310 kcal
       Protein | 11 g

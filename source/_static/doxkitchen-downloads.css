@@ -1,0 +1,122 @@
+@layer components {
+  .dox-download-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+    gap: 0.75rem;
+    margin: 0.9rem 0 1.6rem;
+  }
+
+  .dox-download-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--dd-border);
+    border-left: 4px solid var(--dd-primary);
+    border-radius: 10px;
+    background-color: var(--dd-surface);
+    color: var(--dd-text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+  }
+
+  .dox-download-card:hover {
+    border-color: var(--dd-accent);
+    background-color: var(--dd-surface-alt);
+    color: var(--dd-text);
+    transform: translateY(-1px);
+  }
+
+  .dox-download-card strong {
+    color: var(--dd-primary);
+    font-size: 0.96rem;
+  }
+
+  .dox-download-badge {
+    align-self: flex-start;
+    display: inline-block;
+    padding: 0.1rem 0.45rem;
+    border-radius: 4px;
+    background-color: var(--dd-primary);
+    color: var(--dd-on-primary, var(--dd-bg));
+    font-family: var(--dd-font-mono, monospace);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .dox-download-card-meta .dox-download-badge {
+    background-color: var(--dd-secondary);
+    color: var(--dd-on-secondary, var(--dd-bg));
+  }
+
+  .dox-download-meta {
+    color: var(--dd-text-muted);
+    font-size: 0.82rem;
+    line-height: 1.35;
+  }
+
+  .dox-downloads-box {
+    margin-top: 1.25rem;
+    padding: 0.75rem 0.8rem;
+    border: 1px solid var(--dd-border);
+    border-radius: 10px;
+    background-color: var(--dd-surface);
+  }
+
+  .dox-downloads-heading {
+    margin: 0 0 0.5rem;
+    font-family: var(--dd-font-sans, 'Lato', sans-serif);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--dd-text-muted);
+  }
+
+  .dox-downloads-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .dox-downloads-list a {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.28rem 0.4rem;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    color: var(--dd-text);
+    text-decoration: none;
+  }
+
+  .dox-downloads-list a:hover {
+    background-color: var(--dd-surface-alt);
+    color: var(--dd-primary);
+  }
+
+  .dox-dl-tag {
+    display: inline-block;
+    min-width: 2.8rem;
+    text-align: center;
+    padding: 0.08rem 0.3rem;
+    border-radius: 4px;
+    background-color: color-mix(in oklab, var(--dd-primary) 16%, var(--dd-surface-alt));
+    color: var(--dd-primary);
+    font-family: var(--dd-font-mono, monospace);
+    font-size: 0.66rem;
+    font-weight: 700;
+  }
+
+  @media print {
+    .dox-download-grid,
+    .dox-downloads-box {
+      display: none !important;
+    }
+  }
+}

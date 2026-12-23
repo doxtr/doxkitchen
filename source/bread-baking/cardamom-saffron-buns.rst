@@ -61,6 +61,7 @@ Cardamom & Saffron Morning Buns
 
    .. nutrition::
       :per: per bun
+      :serving-weight: 95 g
 
       Calories | 345 kcal
       Carbs | 44 g

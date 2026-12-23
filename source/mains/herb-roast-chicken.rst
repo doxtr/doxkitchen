@@ -49,6 +49,7 @@ Herb-Crusted Roast Chicken with Lemon & Garlic
 
    .. nutrition::
       :per: per portion
+      :serving-weight: 280 g
 
       Calories | 540 kcal
       Protein | 44 g

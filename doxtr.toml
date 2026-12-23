@@ -1,6 +1,6 @@
 [project]
 name = "doxkitchen"
-version = "0.1.0"
+version = "0.2.0"
 source_dir = "source"
 build_dir = "build"
 latex_name = "doxkitchen"
@@ -37,6 +37,7 @@ required_html_pages = [
   "breakfast/baked-shakshuka.html",
   "breakfast/buckwheat-dutch-baby.html",
   "mains/risotto-alla-milanese.html",
+  "mains/spaghetti-bolognese.html",
   "mains/herb-roast-chicken.html",
   "mains/miso-eggplant-bowl.html",
   "soups-salads/butternut-squash-veloute.html",

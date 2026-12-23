@@ -52,6 +52,7 @@ Baked Shakshuka with Feta & Za'atar
 
    .. nutrition::
       :per: per portion
+      :serving-weight: 340 g
 
       Calories | 420 kcal
       Protein | 22 g

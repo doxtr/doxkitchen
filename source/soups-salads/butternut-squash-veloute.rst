@@ -48,6 +48,7 @@ Roasted Butternut Squash & Ginger Velouté
 
    .. nutrition::
       :per: per portion
+      :serving-weight: 330 g
 
       Calories | 290 kcal
       Protein | 6 g

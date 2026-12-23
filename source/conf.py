@@ -3,8 +3,8 @@
 project = "The Saffron Table"
 copyright = "2026, DoxKitchen · Doxtr Saffron Showcase"
 author = "DoxKitchen Test Kitchen"
-version = "0.1.0"
-release = "0.1.0"
+version = "0.2.0"
+release = "0.2.0"
 language = "en"
 
 extensions = [
@@ -13,6 +13,12 @@ extensions = [
 ]
 
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
+templates_path = ["_templates"]
+html_static_path = ["_static"]
+html_css_files = ["doxkitchen-downloads.css"]
+html_context = {
+    "doxkitchen_downloads_enabled": True,
+}
 
 # -- Saffron Theme Configuration ---------------------------------------------
 doxtr_theme_saffron_unit_system = "original"
@@ -24,7 +30,7 @@ doxtr_theme_saffron_cookbook_meta = {
     "title": "The Saffron Table",
     "subtitle": "Seasonal Baking, Weeknight Mains & Pantry Classics — Scalable From Any Ingredient",
     "author": "DoxKitchen Test Kitchen",
-    "edition": "0.1",
+    "edition": "0.2",
     "date": "December 2026",
 }
 

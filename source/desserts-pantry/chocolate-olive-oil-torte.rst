@@ -53,6 +53,7 @@ Dark Chocolate & Olive Oil Torte
 
    .. nutrition::
       :per: per slice
+      :serving-weight: 105 g
 
       Calories | 430 kcal
       Carbs | 31 g

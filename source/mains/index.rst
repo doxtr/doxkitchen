@@ -7,5 +7,6 @@ Golden saffron risotto, crisp roast chicken, and glossy weeknight grain bowls.
    :maxdepth: 1
 
    risotto-alla-milanese
+   spaghetti-bolognese
    herb-roast-chicken
    miso-eggplant-bowl

@@ -53,6 +53,7 @@ Miso-Glazed Eggplant & Crispy Tofu Bowl
 
    .. nutrition::
       :per: per portion
+      :serving-weight: 420 g
 
       Calories | 460 kcal
       Protein | 21 g

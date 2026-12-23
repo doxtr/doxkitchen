@@ -42,6 +42,7 @@ Charred Broccolini, Burrata & Preserved Lemon Salad
 
    .. nutrition::
       :per: per portion
+      :serving-weight: 240 g
 
       Calories | 430 kcal
       Protein | 19 g
